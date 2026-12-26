@@ -1,0 +1,140 @@
+:root {
+    --principal: #467cce;
+    --fondo:#fffaf3;
+    --texto:#2b2b2b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: System-ui, sans-serif;
+    line-height: 1.6;
+    color: var(--texto);
+    background-color: var(--fondo);
+
+}
+
+img { 
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: var(--principal);
+    color: white;
+}
+
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+#menu {
+    display: none;
+    list-style: none;
+}
+
+#menu.abierto {
+    display: block;
+}
+
+#menu a{
+    display: block;
+    padding: 0.75rem 0;
+}
+
+section{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2.5rem 1rem;
+}
+
+h1, h2 {
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+button,#index a{
+    display: inline-block;
+    padding: 0.75rem 1.25rem;
+    background-color: var(--principal);
+    color: white;
+    border: 0;
+    font:inherit;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#botonMenu{
+    border:1px solid white;
+}
+
+.listaProductos {
+    display: grid;
+    gap:1rem;
+    text-align: center;
+}
+
+article{
+    padding: 1rem;
+    border-radius: 12px;
+    background-color: white;
+}
+
+form{
+    display: grid;
+    gap: 0.5rem;
+    max-width: 400px;
+}
+
+input, textarea{
+    padding: 0.75rem;
+    border: 1px solid #777;
+    border-radius: 8px;
+    font: inherit;
+}
+
+footer{
+    text-align: center;
+    padding: 1.5rem 1rm;
+}
+
+@media (min-width: 768px){
+    #menu,#menu.abierto{
+        display: flex;
+        gap: 1.5rem;
+    }
+
+    #botonMenu{
+        display: none;
+    }
+
+    nav {
+        display: auto;
+    }
+
+    .listaProductos{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

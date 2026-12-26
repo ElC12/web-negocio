@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmacia farmaSalud, Ayacucho</title>
+    <meta name="description" content="Farmacia que cuida tu salud, ubicados en jr arenales, Ayacucho">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header>
+
+        <button id="botonMenu" aria-expanded="false" aria-controls="menu">Menu</button>
+
+        <nav>
+            <ul id="menu">
+                <li><a href="#index" >Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="index">
+            <h1>Bienvenido a Farmacia farmaSalud</h1>
+            <p>Donde tu salud nos importa</p>
+            <a href="#contacto">Realiza una consulta</a>
+        </section>
+
+        <section id="productos">
+            <h2>Nuestros Productos</h2>
+            <p>Descubre nuestra amplia gama de productos farmacéuticos y de cuidado personal.</p>
+
+            <div class="listaProductos">
+                <article>
+
+                <img src="img/1.jpg" alt="Producto 1">
+                <h3>Pastilla 1</h3>
+                <p>Efectivo contra el dolor</p>
+                <p>Precio: S/ 5.00 c/u</p>
+            </article>
+
+            <article>
+                <img src="img/2.webp" alt="Producto 2">
+                <h3>Pastilla 2</h3>
+                <p>Para el resfriado</p>
+                <p>Precio: S/ 7.00 c/u</p>
+            </article>
+
+            <article>
+                <img src="img/3.jpg" alt="Producto 3">
+                <h3>Pastilla 3</h3>
+                <p>Para el insomnio</p>
+                <p>Precio: S/ 8.00 c/u</p>
+            </article>
+
+            <article>
+                <img src="img/4.jpg" alt="Producto 4">
+                <h3>Pastilla 4</h3>
+                <p>Para el dolor de cabeza</p>
+                <p>Precio: S/ 6.00 c/u</p>
+            </article>
+
+            <article>
+                <img src="img/5.jpg" alt="Producto 5">
+                <h3>Pastilla 5</h3>
+                <p>Para el dolor muscular</p>
+                <p>Precio: S/ 9.00 c/u</p>
+            </article>
+
+            <article>
+                <img src="img/6.jpg" alt="Producto 6">
+                <h3>Pastilla 6</h3>
+                <p>Para el dolor de estómago</p>
+                <p>Precio: S/ 10.00 c/u</p>
+            </article>
+            </div>
+        </section>
+
+        <section id="servicios">
+            <h2>Nuestros Servicios</h2>
+            <p>Ofrecemos una amplia gama de servicios para cuidar tu salud.</p>
+            <p>Contamos con personal calificado y equipos modernos para brindarte el mejor servicio.</p>
+            <p>Ofrecemos consultas médicas, recetas y asesoramiento farmacéutico.</p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>¿Tienes alguna pregunta? Escríbenos y nos pondremos en contacto contigo lo antes posible.</p>
+
+            <form id="formulario">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" inputmode="numeric" maxlength="9" pattern="9[0-9]{8}" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+                <button type="submit">Enviar</button>
+                <p id="aviso" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Farmacia farmaSalud. Todos los derechos reservados.</p>
+        <p> Andres Avelino Caceres Dorregaray, Huamanga</p>
+    </footer>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
