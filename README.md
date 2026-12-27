@@ -4,8 +4,8 @@ Sitio web responsive de una farmacia en Ayacucho, proyecto de práctica, negocio
 
 **Ver el sitio:** https://elc12.github.io/web-negocio/
 
-![Página en PC](img/captura.png)
-![Página en Celular](img/captura1.png)
+![Página en PC](img/captura.PNG)
+![Página en Celular](img/captura1.PNG)
 
 ## Funciones
 - Se adapta a celular, tableta y PC
